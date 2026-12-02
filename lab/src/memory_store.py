@@ -252,7 +252,7 @@ class UserProfileStore:
     def write_text(self, user_id: str, content: str) -> Path:
         path = self.path_for(user_id)
         path.parent.mkdir(parents=True, exist_ok=True)
-        path.write_text(content, encoding="utf-8")
+        path.write_text(content, encoding="utf-8", newline="\n")
         return path
 
     def edit_text(self, user_id: str, search_text: str, replacement: str) -> bool:
