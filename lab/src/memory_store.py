@@ -40,8 +40,6 @@ _QUESTION_CUES = (
     "phải không",
     "đúng không",
     "đâu mới là",
-    "có sống ở",
-    "còn ở",
 )
 
 # Các cụm tín hiệu độ tin cậy thấp (phục vụ bonus B1: confidence threshold).

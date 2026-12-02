@@ -31,7 +31,7 @@ def _requested_profile_fields(question: str) -> list[str]:
 
     if any(k in q for k in ("tên", "là ai", "mô tả ngắn", "tóm tắt")):
         requested.append("name")
-    if any(k in q for k in ("ở đâu", "nơi ở", "đang ở", "còn ở", "sống ở", "địa điểm")):
+    if any(k in q for k in ("ở đâu", "nơi ở", "đang ở", "còn ở", "sống ở", "đang sống", "nơi mình", "địa điểm")):
         requested.append("location")
     if any(k in q for k in ("nghề", "công việc", "làm gì")):
         requested.append("profession")
